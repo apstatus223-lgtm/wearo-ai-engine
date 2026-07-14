@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+
+# VS Code
+.vscode/
+
+# AI Models
+*.pt
+*.pth
+models/
+
+# Outputs
+runs/
+outputs/
+
+# Uploads
+uploads/person/*
+uploads/cloth/*
+
+# Environment
+.env
